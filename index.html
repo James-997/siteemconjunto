@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mega Poggers Notícias</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <style>
+        .noticia[hidden] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body>
+<script src="script.js" defer></script>
+    <div id="cabeca">
+        <h1>Mega Poggers Notícias</h1>
+    </div>
+
+    <main>
+        <section id="carrossel" aria-label="Notícias em destaque">
+
+            <article class="noticia">
+                 <img 
+        src="https://images.pexels.com/photos/31376610/pexels-photo-31376610.jpeg">
+
+
+                <span>Tecnologia</span>
+                <h2>Alunos criam robô para ajudar na biblioteca</h2>
+                <p>Projeto organiza livros e facilita a busca dos estudantes.</p>
+            </article>
+
+            <article class="noticia" hidden>
+                 <img
+        src="https://images.pexels.com/photos/34544419/pexels-photo-34544419.jpeg">
+
+
+                <span>Esportes</span>
+                <h2>Equipe da escola conquista campeonato regional</h2>
+                <p>Em uma final emocionante, o time de volei garantiu a vitória no último minuto.</p>
+            </article>
+
+            <article class="noticia" hidden>
+                     <img
+        src="https://www.colegioconsul.com.br/galeria/foto/cd72d0cb5204c4b88af7a5a74399ab06.jpg">
+  
+                <span>Cultura</span>
+                <h2>Feira cultural terá música, jogos e exposições</h2>
+                <p>Evento reúne trabalhos desenvolvidos pelas turmas do técnico.</p>
+            </article>
+
+            <div class="controles">
+                <button
+                    id="anterior"
+                    type="button"
+                    aria-label="Notícia anterior"
+                >←</button>
+
+                <span
+                    id="contador"
+                    role="status"
+                    aria-live="polite"
+                    aria-atomic="true"
+                >Notícia 1 de 3</span>
+
+                <button
+                    id="proximo"
+                    type="button"
+                    aria-label="Próxima notícia"
+                >→</button>
+            </div>
+
+        </section>
+
+        <section class="contato" id="contato">
+            <div class="contato-box">
+                <h2>Quer anunciar algo?</h2>
+                <p>Entre em contato para divulgar eventos, projetos, parcerias ou campanhas da sua turma.</p>
+
+                <form id="formContato" >
+                    <div class="campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seuemail@email.com" required>
+                    </div>
+                    <div class="campo">
+                        <label for="tipo">Idade</label>
+                        <input type="date" id="data" name="data" placeholder="Sua data de Nascimento" required>
+                    </div>
+                    <div class="campo">
+                        <label for="tipo">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="Seu telefone" >
+                    </div>
+                    <div class="campo">
+                        <label for="tipo">Tipo de anúncio</label>
+                        <select id="tipo" name="tipo" required>
+                            <option value="">Selecione</option>
+                            <option value="evento">Evento</option>
+                            <option value="projeto">Projeto</option>
+                            <option value="parceria">Parceria</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" cols="5" placeholder="Descreva o anúncio ou a proposta..." required 
+                       style="max-width: 750px; max-height: 400px;" ></textarea>
+                    </div>
+
+                    <button type="submit" class="botao-enviar">Enviar</button>
+                </form>
+
+                <p id="mensagemFormulario" class="mensagem-formulario" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+<div id="bottomsecret">
+    <div id="partedebaixo">
+        <div class="filinho">
+          <br>  <a href="#">Facebook</a><br>
+        </div>
+
+        <div class="filinho">
+           <br> <a href="#">Instagram</a><br>
+        </div>
+
+        <div class="filinho">
+          <br>  <a href="#">X (antigo Twitter)</a> <br>
+        </div>
+
+         </div>
+<div id="wth">Todos Direitos Registrados Mega Corp 2026</div>
+  </div>
+</body>
+</html>
